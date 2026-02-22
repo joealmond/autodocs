@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Added
+- "Continuous Improvement" section in `AGENTS.md` — instructs all agents to extend context and update agentic capabilities every iteration
+- `.github/skills/reflect/` — new `reflect` skill for reviewing completed work and improving the agentic infrastructure
+- `.github/prompts/reflect.prompt.md` — `/reflect` slash command to trigger agentic layer improvement
+- `.github/instructions/agents.instructions.md` — file-pattern rules for editing `.github/` configuration files
+
+### Changed
+- `.github/agents/coder.agent.md` — added "After Every Task" section for capturing findings and improving agentic layer
+- `.github/agents/reviewer.agent.md` — added "Knowledge Capture" and "Agentic Improvement" review checklists
+- `.github/agents/planner.agent.md` — added "Knowledge & Improvement Planning" section
+- `.github/prompts/done.prompt.md` — added reflection step suggesting `reflect` skill after recording work
+- `.github/skills/onboard/SKILL.md` — added instruction file scanning to onboard context gathering
+
 ## [1.0.0] — 2026-02-22
 
 ### Added

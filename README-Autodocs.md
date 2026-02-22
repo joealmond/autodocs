@@ -51,10 +51,10 @@ curl -sL https://raw.githubusercontent.com/joealmond/autodocs/main/ROADMAP.md -o
 ```
 .github/
   agents/           — 3 AI personas (planner, coder, reviewer)
-  prompts/          — 2 slash commands (/new-task, /done)
+  prompts/          — 3 slash commands (/new-task, /done, /reflect)
   instructions/     — File-pattern rules (auto-applied by glob)
   hooks/            — Stop hook → checks docs are updated
-  skills/           — 3 portable skills (learn, adr, onboard)
+  skills/           — 4 portable skills (learn, adr, onboard, reflect)
   ISSUE_TEMPLATE/   — Task & bug forms with agent config fields
 docs/
   architecture/     — ADRs (Architecture Decision Records)
@@ -94,6 +94,7 @@ Agents hand off to each other: Planner → Coder → Reviewer → Coder (fix) �
 |---|---|
 | `/new-task` | Draft a GitHub Issue with structured format |
 | `/done` | Record completed work in CHANGELOG |
+| `/reflect` | Review and improve the agentic infrastructure |
 
 ### Agent Skills
 
@@ -104,6 +105,7 @@ Portable skills in `.github/skills/` — auto-discovered by the agent based on t
 | `learn` | Save a lesson to `docs/know-how/` |
 | `adr` | Create an Architecture Decision Record |
 | `onboard` | Gather full project context at session start |
+| `reflect` | Review completed work and improve agentic infrastructure |
 ### Stop Hook
 
 When the Coder agent finishes, `autodoc-check.sh` runs automatically. If code files changed but `CHANGELOG.md` wasn't updated, the agent is asked to fix it before finishing.

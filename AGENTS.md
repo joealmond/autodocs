@@ -36,10 +36,10 @@ This context is what makes the difference between a useful response and a generi
 ```
 .github/
   agents/           — AI personas (planner, coder, reviewer)
-  prompts/          — Slash commands (/new-task, /done)
+  prompts/          — Slash commands (/new-task, /done, /reflect)
   instructions/     — File-pattern rules (auto-applied by glob)
   hooks/            — Lifecycle automation (stop → check docs)
-  skills/           — Portable skills (learn, adr, onboard)
+  skills/           — Portable skills (learn, adr, onboard, reflect)
   ISSUE_TEMPLATE/   — GitHub Issue templates (task, bug)
 docs/
   architecture/     — ADRs (Architecture Decision Records)
@@ -95,6 +95,43 @@ AI training data goes stale. Library APIs change between versions. **Never assum
 
 - ADRs: `ADR-NNN-title.md` (e.g., `ADR-001-use-convex.md`)
 - Know-how: `topic-name.md` (e.g., `tanstack-ssr-gotchas.md`)
+
+## Continuous Improvement
+
+Every task is a chance to make the next session smarter. Agents SHOULD improve the project's agentic infrastructure based on what they learn.
+
+### After Every Task
+
+1. **Capture findings** — if you learned something non-obvious, add a know-how entry (`docs/know-how/`)
+2. **Record decisions** — if you made an architectural choice, create an ADR (`docs/architecture/`)
+3. **Update the tech stack** — if you added or upgraded a dependency, update `docs/tech-stack.md`
+
+### Improve the Agentic Layer When Possible
+
+If you notice an opportunity to improve the AI tooling itself, make the change:
+
+- **`AGENTS.md`** — if a project-wide rule is missing or unclear, update it
+- **`.github/agents/`** — if an agent's instructions could be more effective, improve them
+- **`.github/instructions/`** — if you see file-pattern-specific rules that would help future sessions, create or update an instruction file
+- **`.github/skills/`** — if a reusable workflow would save time, create a new skill
+- **`.github/prompts/`** — if a common action would benefit from a slash command, add one
+- **Issue templates** — if task/bug templates are missing useful fields, update them
+
+### What Counts as an Improvement
+
+- A rule you had to figure out that should have been documented
+- A pattern you followed that future agents should know about
+- A file-glob-specific convention that belongs in an instruction file
+- A multi-step workflow that could become a skill
+- A common task that would benefit from a slash command
+- An agent instruction that was too vague or missing context
+
+### Rules for Self-Improvement
+
+- Keep changes small and focused — one improvement per concern
+- Don't break existing conventions — extend them
+- Document what you changed in `CHANGELOG.md`
+- When in doubt, add a know-how entry rather than modifying agent configs
 
 ## What NOT To Do
 

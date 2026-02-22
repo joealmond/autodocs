@@ -32,6 +32,18 @@ Follow the project rules in `AGENTS.md`. Gather context before acting — see th
 - **Don't add new dependencies** without asking — check bundle size and whether a simpler solution exists
 - When you hit a version-specific quirk, **save it** as a know-how entry
 
+## After Every Task
+
+Before finishing, check if the project can learn from what you just did:
+
+1. **Capture findings** — discovered something non-obvious? Add a know-how entry (`docs/know-how/`)
+2. **Record decisions** — made an architectural choice? Create an ADR (`docs/architecture/`)
+3. **Update tech stack** — added or changed a dependency? Update `docs/tech-stack.md`
+4. **Improve the agentic layer** — see `AGENTS.md` → "Continuous Improvement" for what to look for:
+   - Missing instruction files for file-pattern rules you had to figure out
+   - Agent config improvements that would help the next session
+   - New skills or prompts for workflows you did manually
+
 ## When Stuck
 
 1. Search the codebase for similar patterns

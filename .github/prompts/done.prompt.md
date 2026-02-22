@@ -17,6 +17,10 @@ Record completed work by updating the changelog. This is how future AI sessions 
    - A brief summary of what was completed
    - Reference to the GitHub Issue if applicable (e.g., `Closes #42`)
 4. If a lesson was learned, suggest using the `learn` skill to capture it
+5. Check if any agentic improvements are warranted — suggest using the `reflect` skill if:
+   - A non-obvious pattern was followed that should become an instruction file
+   - An agent's instructions could be improved based on this task
+   - A new skill or prompt would help with similar work in the future
 
 ## Changelog Entry Format
 

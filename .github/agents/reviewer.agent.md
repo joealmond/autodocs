@@ -32,10 +32,17 @@ Follow the project rules in `AGENTS.md`. Gather context before reviewing — see
 - [ ] Auth checks where needed
 - [ ] Secrets in env vars, not code
 
-### Documentation
+### Knowledge Capture
 - [ ] CHANGELOG.md updated
 - [ ] Know-how added if something non-obvious was learned
+- [ ] ADR created if an architectural decision was made
+- [ ] Tech stack updated if dependencies changed
 - [ ] Code comments explain "why"
+
+### Agentic Improvement
+- [ ] Check if any file-pattern rules discovered should become instruction files
+- [ ] Check if any repeated workflow should become a skill or prompt
+- [ ] Check if agent instructions could be clearer based on this task
 
 ### Tests
 - [ ] Tests exist for new code
