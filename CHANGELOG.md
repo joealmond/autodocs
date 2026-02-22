@@ -9,8 +9,15 @@ All notable changes to this project will be documented in this file.
 - `.github/skills/reflect/` — new `reflect` skill for reviewing completed work and improving the agentic infrastructure
 - `.github/prompts/reflect.prompt.md` — `/reflect` slash command to trigger agentic layer improvement
 - `.github/instructions/agents.instructions.md` — file-pattern rules for editing `.github/` configuration files
+- `docs/autodocs/` — new directory for autodocs template reference docs, separated from project docs
+- `docs/autodocs/README.md` — explains the autodocs vs project docs separation
 
 ### Changed
+- Moved autodocs-specific know-how files from `docs/know-how/` to `docs/autodocs/know-how/` for clear separation from project docs
+- `docs/know-how/README.md` — clarified as project-specific knowledge base, added pointer to `docs/autodocs/`
+- `AGENTS.md` — updated project structure and "Where Things Live" table to reflect `docs/autodocs/`
+- `README-Autodocs.md` — updated "What You Get" structure to include `docs/autodocs/`
+- `.github/skills/onboard/SKILL.md` — added `docs/autodocs/` scanning step
 - `.github/agents/coder.agent.md` — added "After Every Task" section for capturing findings and improving agentic layer
 - `.github/agents/reviewer.agent.md` — added "Knowledge Capture" and "Agentic Improvement" review checklists
 - `.github/agents/planner.agent.md` — added "Knowledge & Improvement Planning" section

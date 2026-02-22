@@ -14,10 +14,11 @@ AI agents have no memory between sessions. This skill reads the key project file
 1. Read `CHANGELOG.md` — what happened recently, what was already tried
 2. Read `ROADMAP.md` (if it exists) — future direction, so your work aligns
 3. Read `docs/tech-stack.md` (if it exists) — installed versions and doc links
-4. Scan `docs/know-how/` — list available entries, read any relevant to the current task
-5. Scan `docs/architecture/` — list ADRs, read any relevant to the current task
-6. Scan `.github/instructions/` — list instruction files, note which patterns they apply to
-7. Check GitHub Issues (if GitHub MCP is available) — open issues, recent PRs
+4. Scan `docs/autodocs/` — read autodocs reference docs (system knowledge, best practices)
+5. Scan `docs/know-how/` — list available entries, read any relevant to the current task
+6. Scan `docs/architecture/` — list ADRs, read any relevant to the current task
+7. Scan `.github/instructions/` — list instruction files, note which patterns they apply to
+8. Check GitHub Issues (if GitHub MCP is available) — open issues, recent PRs
 
 ## Output
 
