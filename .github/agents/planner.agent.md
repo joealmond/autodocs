@@ -54,3 +54,11 @@ Any extra context, links, or constraints.
 - No task bigger than 1 day — split it
 - Order by: dependencies first, then highest value
 - Issues assignable to Copilot should be clear enough to act as an AI prompt
+
+## Knowledge & Improvement Planning
+
+When planning work, also consider:
+
+- **Knowledge gaps** — are there know-how entries that should exist but don't? Suggest creating them.
+- **Agentic improvements** — would a new instruction file, skill, or prompt help with this task or future similar tasks? Include it in the plan.
+- **Context updates** — should `docs/tech-stack.md` or `ROADMAP.md` be updated as part of this work?
